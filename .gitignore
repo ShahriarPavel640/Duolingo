@@ -1,0 +1,19 @@
+# Executables and Binaries
+*.exe
+*.out
+*.app
+*.o
+*.obj
+*.dll
+
+# Build & Temporary Directories
+build/
+bin/
+.cph/
+.vscode/
+
+# Trash and temporary files
+.trashed*
+*.tmp
+*.log
+desktop.ini
