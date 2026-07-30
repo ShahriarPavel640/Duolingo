@@ -5,6 +5,7 @@
 *.o
 *.obj
 *.dll
+!glut32.dll
 
 # Build & Temporary Directories
 build/
